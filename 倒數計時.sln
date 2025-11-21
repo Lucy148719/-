@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "倒數計時", "倒數計時\倒數計時.csproj", "{D4FDAA88-A127-4CDD-AF9F-9F154A22EE81}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "倒數計時測試版", "倒數計時測試版\倒數計時測試版.csproj", "{C7EABA54-C960-4CBA-8273-E0C1AB27D3C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D4FDAA88-A127-4CDD-AF9F-9F154A22EE81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4FDAA88-A127-4CDD-AF9F-9F154A22EE81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4FDAA88-A127-4CDD-AF9F-9F154A22EE81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4FDAA88-A127-4CDD-AF9F-9F154A22EE81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7EABA54-C960-4CBA-8273-E0C1AB27D3C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7EABA54-C960-4CBA-8273-E0C1AB27D3C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7EABA54-C960-4CBA-8273-E0C1AB27D3C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7EABA54-C960-4CBA-8273-E0C1AB27D3C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDD45C30-348C-40BF-A21A-18B7323B2A6A}
+	EndGlobalSection
+EndGlobal
